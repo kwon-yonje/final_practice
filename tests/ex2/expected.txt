@@ -1,0 +1,41 @@
+[1]
+kim 095
+lee 007
+park 100
+[2]
+kim 095
+lee 007
+park 100
+kim 095
+lee 037
+park 100
+[3]
+no data (nullptr)
+0 3
+[4]
+kim 095
+lee 007
+park 100
+choi 042
+kim 095
+lee 037
+[5]
+kim 095
+lee 007
+park 100
+choi 042
+kim 095
+lee 037
+2/2
+kim 095
+lee 007
+park 100
+choi 042
+kim 095
+lee 037
+none 000
+3/4
+[6]
+kim 095
+4
+illegal index

@@ -1,0 +1,13 @@
+{
+  "name": "고프실 기말 연습",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools"],
+      "settings": {
+        "C_Cpp.default.cppStandard": "c++17",
+        "files.autoSave": "afterDelay"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+[1]
+1. Hype (3min)
+2. Ditto (4min)
+3. OMG (5min)
+best: Ditto (4min)
+12
+[2]
+1. Hype (3min)
+2. Ditto (4min)
+3. OMG (5min)
+best: Ditto (4min)
+1. Super (2min)
+2. Ditto (4min)
+3. OMG (5min)
+best: Super (2min)
+[3]
+ETA (3min)
+OMG (5min)
+2 2
+[4]
+no data (nullptr)
+3
+no data (nullptr)
+3
+[5]
+alive
+expired
+[6]
+1. Hype (3min)
+2. Ditto (4min)
+3. OMG (5min)
+best: Ditto (4min)
+1. none (0min)
+best: none
+2/2

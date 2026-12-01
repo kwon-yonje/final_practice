@@ -1,0 +1,35 @@
+[1]
+09:05
+[2]
+copy constructor
+09:05
+10:15
+[3]
+move constructor
+no data (nullptr)
+09:05
+[4]
+copy assignment
+move assignment
+10:15
+09:05
+no data (nullptr)
+[5]
+0/0
+copy constructor
+10:15
+1/1
+move constructor
+move constructor
+10:15
+09:05
+2/2
+[6]
+00:05
+up1 is empty
+00:05
+[7]
+2 2
+0 1
+2
+expired
